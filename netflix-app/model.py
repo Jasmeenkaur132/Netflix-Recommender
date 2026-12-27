@@ -4,7 +4,7 @@ from sklearn.metrics.pairwise import linear_kernel
 
 
 def load_data():
-    df = pd.read_csv("netflix_titles.csv")
+    df = pd.read_csv(__file__.replace("model.py", "netflix_titles.csv"))
     text = df["description"].fillna("") + " " + df["listed_in"].fillna("")
     X = TfidfVectorizer(stop_words="english").fit_transform(text)
     return df, X
