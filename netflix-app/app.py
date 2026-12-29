@@ -8,7 +8,7 @@ st.set_page_config(page_title="Your next Netflix binge", page_icon="🍿", layou
 
 df, X, words = st.cache_resource(load_data)()
 
-# ---------- Theme: change these colours to make it yours ----------
+# -------- Theme: change these colours to make it yours --------
 st.markdown("""
 <style>
 @import url('https://fonts.googleapis.com/css2?family=League+Gothic&family=Newsreader:opsz,wght@6..72,400;6..72,500&display=swap');
